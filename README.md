@@ -25,8 +25,9 @@
 ## 🚀 Meine Haupt-Projekte & Schwerpunkte
 
 ### 🎡 Fairground Online (Kirmes-Simulation)
-- **[Fairground Live (Twitch & TikTok Crowd)](https://github.com/BlackMautz/Fairground-Online-Twitch):** Interaktive Live-Mod für Twitch & TikTok! Zuschauer spawnen als 3D-Peeps mit echten 3D-Badges, arbeiten an Kassen & Buden und reagieren live im Spiel (`!jubel`, `!klatschen`, `!zugabe`).
-- **[Fairground-Online-BepInEx](https://github.com/BlackMautz/Fairground-Online-BepInEx):** Das 1-Klick IL2CPP Mod-Loader Framework für die Fairground Online Community.
+- **[Fairground-Online-Telemetry (Web-Fahrpult & S2L)](https://github.com/BlackMautz/Fairground-Online-Telemetry):** Echtes Web-Fahrpult im Browser (inkl. DJ-DMX Deck, Sound2Light Audio-Beat-Steuerung, AutoDrive-Touren für Breakdance, Airwolf, Booster, HotShot, Rotator, Sound Express u. v. m.).
+- **[Fairground Live (Twitch & TikTok Crowd)](https://github.com/BlackMautz/Fairground-Online-Twitch):** Interaktive Live-Mod für Twitch & TikTok! Zuschauer spawnen als 3D-Peeps mit echten Badges, arbeiten an Kassen & Buden und reagieren live im Spiel (`!jubel`, `!klatschen`, `!zugabe`).
+- **[Fairground-Online-BepInEx](https://github.com/BlackMautz/Fairground-Online-BepInEx):** Das 1-Klick IL2CPP Mod-Loader Framework (inkl. CoreCLR `dotnet`-Runtime) für die Fairground Online Community.
 - **[FairgroundOnline-StreamDeck](https://github.com/BlackMautz/FairgroundOnline-StreamDeck):** Vollständiges Stream Deck XL Steuerpult für alle Fahrgeschäfte, Lichter, Soundeffekte und Nebelmaschinen.
 
 ### 🚌 TheBus & Telemetrie
