@@ -31,6 +31,7 @@
 - **[FairgroundOnline-StreamDeck](https://github.com/BlackMautz/FairgroundOnline-StreamDeck):** Vollständiges Stream Deck XL Steuerpult für alle Fahrgeschäfte, Lichter, Soundeffekte und Nebelmaschinen.
 
 ### 🚌 TheBus & Telemetrie
+- **[TheBus-ModPack (Fahrtverlauf, Schichtbon & Twitch Crowd)](https://github.com/BlackMautz/TheBus-ModPack):** Komplettes UE4SS-ModPack für The Bus mit nativer **BusStopRadar.exe** (Live-Fahrtverlauf, 19s ATRON-Schichtbon mit Sound & PNG-Export, 1:1 Single- & Dual-PC OBS-Overlay) sowie **TheBusTwitch.exe** (Twitch-Zuschauer inkl. Sub-Monaten, Rollen, Sprechblasen & 3D-Markierung im Bus).
 - **[thebus-dashboard-analyzer](https://github.com/BlackMautz/thebus-dashboard-analyzer):** Echtzeit-Telemetrie Dashboard & Effizienz-Analyse für TheBus.
 - **[TheBus StreamDeck Custom Plugins](https://github.com/BlackMautz/BlackMautz_telemetry_TheBus-streamdeck-custom_Mercedes):** Maßgeschneiderte Stream Deck Integrationen für Mercedes-Benz & Solaris Busse.
 
